@@ -1,0 +1,16 @@
+college_name,city,branch,closing_rank,intake,university_type,fees_tier,category
+Govt Engineering College,Bengaluru,Computer Science,1200,120,Govt,low,General
+Govt Engineering College,Bengaluru,Mechanical,3500,120,Govt,low,General
+Govt Engineering College,Bengaluru,Civil,8000,60,Govt,low,General
+Private Tech Institute,Bengaluru,Computer Science,5000,120,Private,high,General
+Private Tech Institute,Bengaluru,Electronics,9000,60,Private,high,General
+Regional College,Mysuru,Computer Science,20000,60,Govt,low,OBC
+Regional College,Mysuru,Mechanical,25000,60,Govt,low,OBC
+State Institute,Bengaluru,Information Science,6000,60,Govt,low,Cat-1
+State Institute,Bengaluru,Biotechnology,15000,30,Govt,medium,General
+City Engineering College,Hubli,Civil,40000,60,Private,medium,SC
+City Engineering College,Hubli,Mechanical,38000,60,Private,medium,ST
+Private University,Bengaluru,Computer Science,8000,180,Private,premium,General
+Private University,Bengaluru,Electronics,12000,120,Private,premium,General
+District College,Ballari,Mechanical,45000,60,Govt,low,General
+District College,Ballari,Civil,47000,60,Govt,low,General

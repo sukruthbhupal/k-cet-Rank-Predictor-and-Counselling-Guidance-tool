@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KCET Rank Predictor & College Guidance</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fonts: Poppins (headings) + Inter (body) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <span class="logo-icon">🎓</span>
+                <h1>KCET Rank Predictor</h1>
+            </div>
+            <p class="tagline">Predict your rank & find the best colleges for you</p>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Step 1: Rank Prediction -->
+            <section class="card" id="prediction-section">
+                <div class="card-header">
+                    <span class="step-number">Step 1</span>
+                    <h2>Predict Your KCET Rank</h2>
+                </div>
+                
+                <form id="prediction-form" class="form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="physics">Physics Marks (0-60)</label>
+                            <input type="number" id="physics" name="physics" min="0" max="60" step="0.5" required>
+                            <small>Enter marks out of 60</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="chemistry">Chemistry Marks (0-60)</label>
+                            <input type="number" id="chemistry" name="chemistry" min="0" max="60" step="0.5" required>
+                            <small>Enter marks out of 60</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="math">Mathematics Marks (0-60)</label>
+                            <input type="number" id="math" name="math" min="0" max="60" step="0.5" required>
+                            <small>Enter marks out of 60</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="board">Board Percentage (%)</label>
+                            <input type="number" id="board" name="board" min="0" max="100" step="0.01" required>
+                            <small>PUC/12th percentage</small>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="category">Category</label>
+                            <select id="category" name="category" required>
+                                <option value="General">General</option>
+                                <option value="OBC">OBC</option>
+                                <option value="SC">SC</option>
+                                <option value="ST">ST</option>
+                                <option value="Cat-1">Cat-1</option>
+                                <option value="2A">2A</option>
+                                <option value="2B">2B</option>
+                                <option value="3A">3A</option>
+                                <option value="3B">3B</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" id="predict-btn">
+                        <span class="btn-icon">🎯</span>
+                        Predict My Rank
+                    </button>
+                </form>
+                
+                <!-- Prediction Results -->
+                <div id="prediction-results" class="results hidden">
+                    <div class="results-header">
+                        <h3>Your Predicted Rank</h3>
+                    </div>
+                    
+                    <div class="rank-display">
+                        <div class="rank-main">
+                            <span class="rank-label">Predicted Rank</span>
+                            <span class="rank-value" id="predicted-rank">-</span>
+                        </div>
+                        
+                        <div class="rank-range">
+                            <div class="rank-item">
+                                <span class="rank-label">Best Case (P10)</span>
+                                <span class="rank-value small" id="p10-rank">-</span>
+                            </div>
+                            <div class="rank-item">
+                                <span class="rank-label">Worst Case (P90)</span>
+                                <span class="rank-value small" id="p90-rank">-</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="score-info">
+                        <div class="score-item">
+                            <span class="label">KCET Score:</span>
+                            <span class="value" id="kcet-score">-</span>
+                        </div>
+                        <div class="score-item">
+                            <span class="label">Confidence:</span>
+                            <span class="value" id="confidence">-</span>
+                        </div>
+                    </div>
+                    
+                    <div class="explanation" id="explanation">
+                        Loading explanation...
+                    </div>
+                </div>
+            </section>
+
+            <!-- Step 2: College Recommendations -->
+            <section class="card" id="recommendation-section">
+                <div class="card-header">
+                    <span class="step-number">Step 2</span>
+                    <h2>Find Your Best-Fit Colleges</h2>
+                </div>
+                
+                <form id="recommendation-form" class="form">
+                    <div class="form-grid">
+                        <div class="form-group">
+                            <label for="rank-input">Your Rank</label>
+                            <input type="number" id="rank-input" name="rank" min="1" max="200000" required>
+                            <small>Predicted or actual rank</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="rec-category">Category</label>
+                            <select id="rec-category" name="category" required>
+                                <option value="General">General</option>
+                                <option value="OBC">OBC</option>
+                                <option value="SC">SC</option>
+                                <option value="ST">ST</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="branches">Preferred Branches</label>
+                            <select id="branches" name="branches" multiple>
+                                <option value="*all">📚 All Branches</option>
+                                <option value="Computer Science">💻 Computer Science</option>
+                                <option value="Information Science">📊 Information Science</option>
+                                <option value="Electronics and Communication">📡 Electronics & Communication</option>
+                                <option value="Electrical and Electronics">⚡ Electrical & Electronics</option>
+                                <option value="Mechanical Engineering">⚙️ Mechanical Engineering</option>
+                                <option value="Civil Engineering">🏗️ Civil Engineering</option>
+                                <option value="Biotechnology">🔬 Biotechnology</option>
+                                <option value="Industrial Engineering">🏭 Industrial Engineering</option>
+                            </select>
+                            <small>Select "All Branches" for all options, or choose specific branches</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="cities">Preferred Cities</label>
+                            <select id="cities" name="cities" multiple>
+                                <option value="*all">🌍 All Cities</option>
+                                <option value="Bangalore">🏢 Bangalore</option>
+                                <option value="Mysore">🏛️ Mysore</option>
+                                <option value="Mangalore">⛱️ Mangalore</option>
+                                <option value="Hubli">🌆 Hubli</option>
+                                <option value="Manipal">🏞️ Manipal</option>
+                                <option value="Tumkur">🏘️ Tumkur</option>
+                                <option value="Hassan">🌲 Hassan</option>
+                            </select>
+                            <small>Select "All Cities" for all options, or choose specific cities</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="budget">Budget Tier</label>
+                            <select id="budget" name="budget">
+                                <option value="all">All Budgets</option>
+                                <option value="low">Low (Govt/Aided)</option>
+                                <option value="medium">Medium</option>
+                                <option value="high">High</option>
+                                <option value="premium">Premium</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary" id="recommend-btn">
+                        <span class="btn-icon">🏫</span>
+                        Get College Recommendations
+                    </button>
+                </form>
+                
+                <!-- Recommendation Results -->
+                <div id="recommendation-results" class="results hidden">
+                    <div class="guidance-box">
+                        <h4>📋 Your College Selection Strategy</h4>
+                        <p id="guidance-text">Loading guidance...</p>
+                    </div>
+                    
+                    <div class="colleges-container">
+                        <!-- Safe Colleges -->
+                        <div class="college-category">
+                            <h3 class="category-title safe">
+                                <span class="category-icon">🟢</span>
+                                Safe Colleges
+                                <span class="count" id="safe-count">0</span>
+                            </h3>
+                            <p class="category-description">High admission probability (80-90%)</p>
+                            <div id="safe-colleges" class="colleges-list">
+                                <!-- Colleges will be inserted here -->
+                            </div>
+                        </div>
+                        
+                        <!-- Target Colleges -->
+                        <div class="college-category">
+                            <h3 class="category-title target">
+                                <span class="category-icon">🟡</span>
+                                Target Colleges
+                                <span class="count" id="target-count">0</span>
+                            </h3>
+                            <p class="category-description">Good chance (50-70%)</p>
+                            <div id="target-colleges" class="colleges-list">
+                                <!-- Colleges will be inserted here -->
+                            </div>
+                        </div>
+                        
+                        <!-- Reach Colleges -->
+                        <div class="college-category">
+                            <h3 class="category-title reach">
+                                <span class="category-icon">🔴</span>
+                                Reach Colleges
+                                <span class="count" id="reach-count">0</span>
+                            </h3>
+                            <p class="category-description">Possible but competitive (20-40%)</p>
+                            <div id="reach-colleges" class="colleges-list">
+                                <!-- Colleges will be inserted here -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Counselling Guidance -->
+            <section class="card guidance-card">
+                <div class="card-header">
+                    <h2>💡 Counselling Tips & Guidance</h2>
+                </div>
+                
+                <div class="tips-container">
+                    <div class="tip-item">
+                        <h4>Understanding Safe/Target/Reach</h4>
+                        <p><strong>Safe colleges</strong> are those where your rank is significantly better than the cutoff. You have a very high chance of admission here.</p>
+                        <p><strong>Target colleges</strong> have cutoffs close to your rank. These are realistic options where you're competitive.</p>
+                        <p><strong>Reach colleges</strong> are aspirational - your rank is slightly below the cutoff, but worth trying if seats open up.</p>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <h4>Choice Filling Strategy</h4>
+                        <p>Fill choices in this order:</p>
+                        <ol>
+                            <li>Start with your dream reach colleges</li>
+                            <li>Add all target colleges in preference order</li>
+                            <li>Include plenty of safe colleges</li>
+                            <li>Don't leave any choice blank - more options = better</li>
+                        </ol>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <h4>Important Factors to Consider</h4>
+                        <ul>
+                            <li><strong>Branch vs College:</strong> A good branch at a decent college > average branch at top college</li>
+                            <li><strong>Location:</strong> Bangalore has more placement opportunities but higher costs</li>
+                            <li><strong>University Type:</strong> Autonomous colleges have more flexibility</li>
+                            <li><strong>Placement Records:</strong> Research company visits and average packages</li>
+                            <li><strong>Infrastructure:</strong> Visit campuses if possible</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <h4>Common Mistakes to Avoid</h4>
+                        <ul>
+                            <li>Filling only reach colleges - always have backups</li>
+                            <li>Ignoring lower-ranked branches you'd actually enjoy</li>
+                            <li>Not researching college facilities and faculty</li>
+                            <li>Choosing solely based on cutoff ranks</li>
+                            <li>Missing document verification deadlines</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="tip-item">
+                        <h4>Quick Checklist (interactive)</h4>
+                        <p>Use this checklist while preparing your counselling preferences. You can copy or download it.</p>
+                        <div id="counselling-checklist" class="checklist">
+                            <label><input type="checkbox" class="check-item" data-text="Verified documents (10+2, ID, category)"/> Verified documents (10+2, ID, category)</label>
+                            <label><input type="checkbox" class="check-item" data-text="Shortlisted 3-5 Dream/Reach colleges"/> Shortlisted 3-5 Dream/Reach colleges</label>
+                            <label><input type="checkbox" class="check-item" data-text="Shortlisted 5-10 Target colleges"/> Shortlisted 5-10 Target colleges</label>
+                            <label><input type="checkbox" class="check-item" data-text="Selected 5-8 Safe colleges"/> Selected 5-8 Safe colleges</label>
+                            <label><input type="checkbox" class="check-item" data-text="Checked fee structure & scholarship options"/> Checked fee structure & scholarship options</label>
+                            <label><input type="checkbox" class="check-item" data-text="Reviewed placement reports & alumni"/> Reviewed placement reports & alumni</label>
+                        </div>
+                        <div style="margin-top:8px">
+                            <button id="copy-checklist" class="btn small">Copy Checklist</button>
+                            <button id="download-checklist" class="btn small">Download Checklist</button>
+                            <button id="reset-checklist" class="btn small ghost">Reset</button>
+                        </div>
+                    </div>
+
+                    <div class="tip-item">
+                        <h4>FAQ & Short Guidance</h4>
+                        <div class="faq">
+                            <button class="faq-question">How many choices should I fill? <span class="faq-toggle">▸</span></button>
+                            <div class="faq-answer hidden">Aim for 30-40 choices across reach, target and safe categories. Don't leave blank slots.</div>
+
+                            <button class="faq-question">Should I prefer branch over college? <span class="faq-toggle">▸</span></button>
+                            <div class="faq-answer hidden">If you have a clear branch preference, prioritize branch. Otherwise choose a balance: good branch + decent college.</div>
+
+                            <button class="faq-question">When to change preferences? <span class="faq-toggle">▸</span></button>
+                            <div class="faq-answer hidden">Change only if new information arrives (confirmations, official cutoffs, seat matrix). Keep backups ready during rounds.</div>
+                        </div>
+                    </div>
+
+                    <div class="tip-item">
+                        <h4>Action Plan</h4>
+                        <p class="muted">A short 3-step plan you can follow in the next 48 hours:</p>
+                        <ol>
+                            <li>Finalize documents & scan copies for upload.</li>
+                            <li>Shortlist 5 reach, 10 target, 10 safe colleges and note intake/cutoffs.</li>
+                            <li>Prepare a preference order and save it (keep at least 10 safe options).</li>
+                        </ol>
+                        <p class="muted">Use the checklist above and export it before counselling.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>⚠️ <strong>Disclaimer:</strong> This tool provides estimates based on synthetic data. Always refer to KEA official website for accurate cutoffs and counselling information.</p>
+            <p>Built with ❤️ for Karnataka engineering aspirants | © 2024 KCET Rank Predictor</p>
+        </footer>
+    </div>
+
+    <!-- Loading Overlay -->
+    <div id="loading-overlay" class="loading-overlay hidden">
+        <div class="spinner"></div>
+        <p>Processing...</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

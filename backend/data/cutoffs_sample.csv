@@ -1,0 +1,331 @@
+college_name,city,branch,category,year,closing_rank,intake,university_type,fees_tier
+RV College of Engineering,Bangalore,Computer Science,General,2024,1200,180,Autonomous,low
+BMS College of Engineering,Bangalore,Computer Science,General,2024,1500,180,Autonomous,low
+PES University,Bangalore,Computer Science,General,2024,1800,180,Autonomous,low
+MS Ramaiah Institute of Technology,Bangalore,Information Science,General,2024,2100,180,Autonomous,low
+Dayananda Sagar College of Engineering,Bangalore,Information Science,General,2024,2400,180,Autonomous,low
+BMS Institute of Technology,Mysore,Information Science,General,2024,2700,180,Autonomous,low
+NIE Institute of Technology,Mysore,Electronics and Communication,General,2024,3000,120,Autonomous,low
+SJCE Mysore,Mysore,Electronics and Communication,OBC,2024,3300,120,Autonomous,low
+The National Institute of Engineering,Mysore,Electronics and Communication,OBC,2024,3600,120,Autonomous,low
+Malnad College of Engineering,Mysore,Electrical and Electronics,OBC,2024,3900,120,Autonomous,low
+NMAM Institute of Technology,Mangalore,Electrical and Electronics,OBC,2024,4200,120,Autonomous,low
+Sahyadri College of Engineering,Mangalore,Electrical and Electronics,OBC,2024,4500,120,Government,low
+MIT Manipal,Mangalore,Mechanical Engineering,OBC,2024,4800,120,Government,low
+KLE Technological University,Mangalore,Mechanical Engineering,OBC,2024,5100,120,Government,medium
+BVB College of Engineering,Mangalore,Mechanical Engineering,SC,2024,5400,120,Government,medium
+Siddaganga Institute of Technology,Hubli,Civil Engineering,SC,2024,5700,120,Government,medium
+CMR Institute of Technology,Hubli,Civil Engineering,SC,2024,6000,120,Government,medium
+Reva University,Hubli,Civil Engineering,SC,2024,6300,120,Government,medium
+Bangalore Institute of Technology,Hubli,Biotechnology,SC,2024,6600,120,Government,medium
+Sir M Visvesvaraya Institute of Technology,Hubli,Biotechnology,SC,2024,6900,120,Government,medium
+JSS Science and Technology University,Manipal,Biotechnology,SC,2024,7200,120,Government,medium
+Global Academy of Technology,Manipal,Industrial Engineering,ST,2024,7500,120,Government,medium
+New Horizon College of Engineering,Manipal,Industrial Engineering,ST,2024,7800,120,Private,medium
+Acharya Institute of Technology,Manipal,Industrial Engineering,ST,2024,8100,120,Private,medium
+AMC Engineering College,Manipal,Computer Science,ST,2024,8400,180,Private,medium
+Vidyavardhaka College of Engineering,Tumkur,Computer Science,ST,2024,8700,180,Private,medium
+Nitte Meenakshi Institute of Technology,Tumkur,Computer Science,ST,2024,9000,180,Private,high
+East West Institute of Technology,Tumkur,Information Science,ST,2024,9300,180,Private,high
+Oxford College of Engineering,Tumkur,Information Science,Cat-1,2024,9600,180,Private,high
+Jyothy Institute of Technology,Tumkur,Information Science,Cat-1,2024,9900,180,Private,high
+Presidency University,Hassan,Electronics and Communication,Cat-1,2024,10200,120,Private,high
+Ramaiah University of Applied Sciences,Hassan,Electronics and Communication,Cat-1,2024,10500,120,Private,high
+Alliance University,Hassan,Electronics and Communication,Cat-1,2024,10800,120,Private,high
+Kristu Jayanti College,Hassan,Electrical and Electronics,Cat-1,2024,11100,120,Autonomous,high
+Atria Institute of Technology,Hassan,Electrical and Electronics,Cat-1,2024,11400,120,Autonomous,high
+Sri Sri Institute of Technology,Bangalore,Electrical and Electronics,2A,2024,11700,120,Autonomous,high
+Bangalore Technological Institute,Bangalore,Mechanical Engineering,2A,2024,12000,120,Autonomous,high
+Govt College of Engineering Bangalore,Bangalore,Mechanical Engineering,2A,2024,12300,120,Autonomous,high
+Chanakya University,Bangalore,Mechanical Engineering,2A,2024,12600,120,Autonomous,high
+Christ University School of Engineering,Bangalore,Civil Engineering,2A,2024,12900,120,Autonomous,premium
+Jain University,Mysore,Civil Engineering,2A,2024,13200,120,Autonomous,premium
+Manipal Institute of Technology,Mysore,Civil Engineering,2A,2024,13500,120,Autonomous,premium
+Sharnbasva University,Mysore,Biotechnology,2B,2024,13800,120,Autonomous,premium
+KS Institute of Technology,Mysore,Biotechnology,2B,2024,14100,120,Autonomous,premium
+Sapthagiri College of Engineering,Mysore,Biotechnology,2B,2024,14400,120,Government,premium
+ACS College of Engineering,Mangalore,Industrial Engineering,2B,2024,14700,120,Government,premium
+RV College of Engineering,Mangalore,Industrial Engineering,2B,2024,15000,120,Government,premium
+BMS College of Engineering,Mangalore,Industrial Engineering,2B,2024,15300,120,Government,premium
+PES University,Mangalore,Computer Science,2B,2024,15600,180,Government,premium
+MS Ramaiah Institute of Technology,Mangalore,Computer Science,3A,2024,15900,180,Government,premium
+Dayananda Sagar College of Engineering,Hubli,Computer Science,3A,2024,16200,180,Government,premium
+BMS Institute of Technology,Hubli,Information Science,3A,2024,16500,180,Government,premium
+NIE Institute of Technology,Hubli,Information Science,3A,2024,16800,180,Government,low
+SJCE Mysore,Hubli,Information Science,3A,2024,17100,180,Government,low
+The National Institute of Engineering,Hubli,Electronics and Communication,3A,2024,17400,120,Government,low
+Malnad College of Engineering,Manipal,Electronics and Communication,3A,2024,17700,120,Private,low
+NMAM Institute of Technology,Manipal,Electronics and Communication,3B,2024,18000,120,Private,low
+Sahyadri College of Engineering,Manipal,Electrical and Electronics,3B,2024,18300,120,Private,low
+MIT Manipal,Manipal,Electrical and Electronics,3B,2024,18600,120,Private,low
+KLE Technological University,Manipal,Electrical and Electronics,3B,2024,18900,120,Private,low
+BVB College of Engineering,Tumkur,Mechanical Engineering,3B,2024,19200,120,Private,low
+Siddaganga Institute of Technology,Tumkur,Mechanical Engineering,3B,2024,19500,120,Private,low
+CMR Institute of Technology,Tumkur,Mechanical Engineering,3B,2024,19800,120,Private,low
+Reva University,Tumkur,Civil Engineering,General,2024,20100,120,Private,low
+Bangalore Institute of Technology,Tumkur,Civil Engineering,General,2024,20400,120,Private,low
+Sir M Visvesvaraya Institute of Technology,Hassan,Civil Engineering,General,2024,20700,120,Private,medium
+JSS Science and Technology University,Hassan,Biotechnology,General,2024,21000,120,Autonomous,medium
+Global Academy of Technology,Hassan,Biotechnology,General,2024,21300,120,Autonomous,medium
+New Horizon College of Engineering,Hassan,Biotechnology,General,2024,21600,120,Autonomous,medium
+Acharya Institute of Technology,Hassan,Industrial Engineering,General,2024,21900,120,Autonomous,medium
+AMC Engineering College,Bangalore,Industrial Engineering,OBC,2024,22200,120,Autonomous,medium
+Vidyavardhaka College of Engineering,Bangalore,Industrial Engineering,OBC,2024,22500,120,Autonomous,medium
+Nitte Meenakshi Institute of Technology,Bangalore,Computer Science,OBC,2024,22800,180,Autonomous,medium
+East West Institute of Technology,Bangalore,Computer Science,OBC,2024,23100,180,Autonomous,medium
+Oxford College of Engineering,Bangalore,Computer Science,OBC,2024,23400,180,Autonomous,medium
+Jyothy Institute of Technology,Mysore,Information Science,OBC,2024,23700,180,Autonomous,medium
+Presidency University,Mysore,Information Science,OBC,2024,24000,180,Autonomous,medium
+Ramaiah University of Applied Sciences,Mysore,Information Science,SC,2024,24300,180,Government,medium
+Alliance University,Mysore,Electronics and Communication,SC,2024,24600,120,Government,high
+Kristu Jayanti College,Mysore,Electronics and Communication,SC,2024,24900,120,Government,high
+Atria Institute of Technology,Mangalore,Electronics and Communication,SC,2024,25200,120,Government,high
+Sri Sri Institute of Technology,Mangalore,Electrical and Electronics,SC,2024,25500,120,Government,high
+Bangalore Technological Institute,Mangalore,Electrical and Electronics,SC,2024,25800,120,Government,high
+Govt College of Engineering Bangalore,Mangalore,Electrical and Electronics,SC,2024,26100,120,Government,high
+Chanakya University,Mangalore,Mechanical Engineering,ST,2024,26400,120,Government,high
+Christ University School of Engineering,Hubli,Mechanical Engineering,ST,2024,26700,120,Government,high
+Jain University,Hubli,Mechanical Engineering,ST,2024,27000,120,Government,high
+Manipal Institute of Technology,Hubli,Civil Engineering,ST,2024,27300,120,Government,high
+Sharnbasva University,Hubli,Civil Engineering,ST,2024,27600,120,Private,high
+KS Institute of Technology,Hubli,Civil Engineering,ST,2024,27900,120,Private,high
+Sapthagiri College of Engineering,Manipal,Biotechnology,ST,2024,28200,120,Private,high
+ACS College of Engineering,Manipal,Biotechnology,Cat-1,2024,28500,120,Private,premium
+RV College of Engineering,Manipal,Biotechnology,Cat-1,2024,28800,120,Private,premium
+BMS College of Engineering,Manipal,Industrial Engineering,Cat-1,2024,29100,120,Private,premium
+PES University,Manipal,Industrial Engineering,Cat-1,2024,29400,120,Private,premium
+MS Ramaiah Institute of Technology,Tumkur,Industrial Engineering,Cat-1,2024,29700,120,Private,premium
+Dayananda Sagar College of Engineering,Tumkur,Computer Science,Cat-1,2024,30000,180,Private,premium
+BMS Institute of Technology,Tumkur,Computer Science,Cat-1,2024,30300,180,Private,premium
+NIE Institute of Technology,Tumkur,Computer Science,2A,2024,30600,180,Private,premium
+SJCE Mysore,Tumkur,Information Science,2A,2024,30900,180,Autonomous,premium
+The National Institute of Engineering,Hassan,Information Science,2A,2024,31200,180,Autonomous,premium
+Malnad College of Engineering,Hassan,Information Science,2A,2024,31500,180,Autonomous,premium
+NMAM Institute of Technology,Hassan,Electronics and Communication,2A,2024,31800,120,Autonomous,premium
+Sahyadri College of Engineering,Hassan,Electronics and Communication,2A,2024,32100,120,Autonomous,premium
+MIT Manipal,Hassan,Electronics and Communication,2A,2024,32400,120,Autonomous,low
+KLE Technological University,Bangalore,Electrical and Electronics,2B,2024,32700,120,Autonomous,low
+BVB College of Engineering,Bangalore,Electrical and Electronics,2B,2024,33000,120,Autonomous,low
+Siddaganga Institute of Technology,Bangalore,Electrical and Electronics,2B,2024,33300,120,Autonomous,low
+CMR Institute of Technology,Bangalore,Mechanical Engineering,2B,2024,33600,120,Autonomous,low
+Reva University,Bangalore,Mechanical Engineering,2B,2024,33900,120,Autonomous,low
+Bangalore Institute of Technology,Mysore,Mechanical Engineering,2B,2024,34200,120,Government,low
+Sir M Visvesvaraya Institute of Technology,Mysore,Civil Engineering,2B,2024,34500,120,Government,low
+JSS Science and Technology University,Mysore,Civil Engineering,3A,2024,34800,120,Government,low
+Global Academy of Technology,Mysore,Civil Engineering,3A,2024,35100,120,Government,low
+New Horizon College of Engineering,Mysore,Biotechnology,3A,2024,35400,120,Government,low
+Acharya Institute of Technology,Mangalore,Biotechnology,3A,2024,35700,120,Government,low
+AMC Engineering College,Mangalore,Biotechnology,3A,2024,36000,120,Government,low
+Vidyavardhaka College of Engineering,Mangalore,Industrial Engineering,3A,2024,36300,120,Government,medium
+Nitte Meenakshi Institute of Technology,Mangalore,Industrial Engineering,3A,2024,36600,120,Government,medium
+East West Institute of Technology,Mangalore,Industrial Engineering,3B,2024,36900,120,Government,medium
+Oxford College of Engineering,Hubli,Computer Science,3B,2024,37200,180,Government,medium
+Jyothy Institute of Technology,Hubli,Computer Science,3B,2024,37500,180,Private,medium
+Presidency University,Hubli,Computer Science,3B,2024,37800,180,Private,medium
+Ramaiah University of Applied Sciences,Hubli,Information Science,3B,2024,38100,180,Private,medium
+Alliance University,Hubli,Information Science,3B,2024,38400,180,Private,medium
+Kristu Jayanti College,Manipal,Information Science,3B,2024,38700,180,Private,medium
+Atria Institute of Technology,Manipal,Electronics and Communication,General,2024,39000,120,Private,medium
+Sri Sri Institute of Technology,Manipal,Electronics and Communication,General,2024,39300,120,Private,medium
+Bangalore Technological Institute,Manipal,Electronics and Communication,General,2024,39600,120,Private,medium
+Govt College of Engineering Bangalore,Manipal,Electrical and Electronics,General,2024,39900,120,Private,medium
+Chanakya University,Tumkur,Electrical and Electronics,General,2024,40200,120,Private,high
+Christ University School of Engineering,Tumkur,Electrical and Electronics,General,2024,40500,120,Private,high
+Jain University,Tumkur,Mechanical Engineering,General,2024,40800,120,Autonomous,high
+Manipal Institute of Technology,Tumkur,Mechanical Engineering,OBC,2024,41100,120,Autonomous,high
+Sharnbasva University,Tumkur,Mechanical Engineering,OBC,2024,41400,120,Autonomous,high
+KS Institute of Technology,Hassan,Civil Engineering,OBC,2024,41700,120,Autonomous,high
+Sapthagiri College of Engineering,Hassan,Civil Engineering,OBC,2024,42000,120,Autonomous,high
+ACS College of Engineering,Hassan,Civil Engineering,OBC,2024,42300,120,Autonomous,high
+RV College of Engineering,Hassan,Biotechnology,OBC,2024,42600,120,Autonomous,high
+BMS College of Engineering,Hassan,Biotechnology,OBC,2024,42900,120,Autonomous,high
+PES University,Bangalore,Biotechnology,SC,2024,43200,120,Autonomous,high
+MS Ramaiah Institute of Technology,Bangalore,Industrial Engineering,SC,2024,43500,120,Autonomous,high
+Dayananda Sagar College of Engineering,Bangalore,Industrial Engineering,SC,2024,43800,120,Autonomous,high
+BMS Institute of Technology,Bangalore,Industrial Engineering,SC,2024,44100,120,Government,premium
+NIE Institute of Technology,Bangalore,Computer Science,SC,2024,44400,180,Government,premium
+SJCE Mysore,Mysore,Computer Science,SC,2024,44700,180,Government,premium
+The National Institute of Engineering,Mysore,Computer Science,SC,2024,45000,180,Government,premium
+Malnad College of Engineering,Mysore,Information Science,ST,2024,45300,180,Government,premium
+NMAM Institute of Technology,Mysore,Information Science,ST,2024,45600,180,Government,premium
+Sahyadri College of Engineering,Mysore,Information Science,ST,2024,45900,180,Government,premium
+MIT Manipal,Mangalore,Electronics and Communication,ST,2024,46200,120,Government,premium
+KLE Technological University,Mangalore,Electronics and Communication,ST,2024,46500,120,Government,premium
+BVB College of Engineering,Mangalore,Electronics and Communication,ST,2024,46800,120,Government,premium
+Siddaganga Institute of Technology,Mangalore,Electrical and Electronics,ST,2024,47100,120,Government,premium
+CMR Institute of Technology,Mangalore,Electrical and Electronics,Cat-1,2024,47400,120,Private,premium
+Reva University,Hubli,Electrical and Electronics,Cat-1,2024,47700,120,Private,premium
+Bangalore Institute of Technology,Hubli,Mechanical Engineering,Cat-1,2024,48000,120,Private,low
+Sir M Visvesvaraya Institute of Technology,Hubli,Mechanical Engineering,Cat-1,2024,48300,120,Private,low
+JSS Science and Technology University,Hubli,Mechanical Engineering,Cat-1,2024,48600,120,Private,low
+Global Academy of Technology,Hubli,Civil Engineering,Cat-1,2024,48900,120,Private,low
+New Horizon College of Engineering,Manipal,Civil Engineering,Cat-1,2024,49200,120,Private,low
+Acharya Institute of Technology,Manipal,Civil Engineering,2A,2024,49500,120,Private,low
+AMC Engineering College,Manipal,Biotechnology,2A,2024,49800,120,Private,low
+Vidyavardhaka College of Engineering,Manipal,Biotechnology,2A,2024,50100,120,Private,low
+Nitte Meenakshi Institute of Technology,Manipal,Biotechnology,2A,2024,50400,120,Private,low
+East West Institute of Technology,Tumkur,Industrial Engineering,2A,2024,50700,120,Autonomous,low
+Oxford College of Engineering,Tumkur,Industrial Engineering,2A,2024,51000,120,Autonomous,low
+Jyothy Institute of Technology,Tumkur,Industrial Engineering,2A,2024,51300,120,Autonomous,low
+Presidency University,Tumkur,Computer Science,2B,2024,51600,180,Autonomous,low
+Ramaiah University of Applied Sciences,Tumkur,Computer Science,2B,2024,51900,180,Autonomous,medium
+Alliance University,Hassan,Computer Science,2B,2024,52200,180,Autonomous,medium
+Kristu Jayanti College,Hassan,Information Science,2B,2024,52500,180,Autonomous,medium
+Atria Institute of Technology,Hassan,Information Science,2B,2024,52800,180,Autonomous,medium
+Sri Sri Institute of Technology,Hassan,Information Science,2B,2024,53100,180,Autonomous,medium
+Bangalore Technological Institute,Hassan,Electronics and Communication,2B,2024,53400,120,Autonomous,medium
+Govt College of Engineering Bangalore,Bangalore,Electronics and Communication,3A,2024,53700,120,Autonomous,medium
+Chanakya University,Bangalore,Electronics and Communication,3A,2024,54000,120,Government,medium
+Christ University School of Engineering,Bangalore,Electrical and Electronics,3A,2024,54300,120,Government,medium
+Jain University,Bangalore,Electrical and Electronics,3A,2024,54600,120,Government,medium
+Manipal Institute of Technology,Bangalore,Electrical and Electronics,3A,2024,54900,120,Government,medium
+Sharnbasva University,Mysore,Mechanical Engineering,3A,2024,55200,120,Government,medium
+KS Institute of Technology,Mysore,Mechanical Engineering,3A,2024,55500,120,Government,medium
+Sapthagiri College of Engineering,Mysore,Mechanical Engineering,3B,2024,55800,120,Government,high
+ACS College of Engineering,Mysore,Civil Engineering,3B,2024,56100,120,Government,high
+RV College of Engineering,Mysore,Civil Engineering,3B,2024,56400,120,Government,high
+BMS College of Engineering,Mangalore,Civil Engineering,3B,2024,56700,120,Government,high
+PES University,Mangalore,Biotechnology,3B,2024,57000,120,Government,high
+MS Ramaiah Institute of Technology,Mangalore,Biotechnology,3B,2024,57300,120,Private,high
+Dayananda Sagar College of Engineering,Mangalore,Biotechnology,3B,2024,57600,120,Private,high
+BMS Institute of Technology,Mangalore,Industrial Engineering,General,2024,57900,120,Private,high
+NIE Institute of Technology,Hubli,Industrial Engineering,General,2024,58200,120,Private,high
+SJCE Mysore,Hubli,Industrial Engineering,General,2024,58500,120,Private,high
+The National Institute of Engineering,Hubli,Computer Science,General,2024,58800,180,Private,high
+Malnad College of Engineering,Hubli,Computer Science,General,2024,59100,180,Private,high
+NMAM Institute of Technology,Hubli,Computer Science,General,2024,59400,180,Private,high
+Sahyadri College of Engineering,Manipal,Information Science,General,2024,59700,180,Private,premium
+MIT Manipal,Manipal,Information Science,OBC,2024,60000,180,Private,premium
+KLE Technological University,Manipal,Information Science,OBC,2024,60300,180,Private,premium
+BVB College of Engineering,Manipal,Electronics and Communication,OBC,2024,60600,120,Autonomous,premium
+Siddaganga Institute of Technology,Manipal,Electronics and Communication,OBC,2024,60900,120,Autonomous,premium
+CMR Institute of Technology,Tumkur,Electronics and Communication,OBC,2024,61200,120,Autonomous,premium
+Reva University,Tumkur,Electrical and Electronics,OBC,2024,61500,120,Autonomous,premium
+Bangalore Institute of Technology,Tumkur,Electrical and Electronics,OBC,2024,61800,120,Autonomous,premium
+Sir M Visvesvaraya Institute of Technology,Tumkur,Electrical and Electronics,SC,2024,62100,120,Autonomous,premium
+JSS Science and Technology University,Tumkur,Mechanical Engineering,SC,2024,62400,120,Autonomous,premium
+Global Academy of Technology,Hassan,Mechanical Engineering,SC,2024,62700,120,Autonomous,premium
+New Horizon College of Engineering,Hassan,Mechanical Engineering,SC,2024,63000,120,Autonomous,premium
+Acharya Institute of Technology,Hassan,Civil Engineering,SC,2024,63300,120,Autonomous,premium
+AMC Engineering College,Hassan,Civil Engineering,SC,2024,63600,120,Autonomous,low
+Vidyavardhaka College of Engineering,Hassan,Civil Engineering,SC,2024,63900,120,Government,low
+Nitte Meenakshi Institute of Technology,Bangalore,Biotechnology,ST,2024,64200,120,Government,low
+East West Institute of Technology,Bangalore,Biotechnology,ST,2024,64500,120,Government,low
+Oxford College of Engineering,Bangalore,Biotechnology,ST,2024,64800,120,Government,low
+Jyothy Institute of Technology,Bangalore,Industrial Engineering,ST,2024,65100,120,Government,low
+Presidency University,Bangalore,Industrial Engineering,ST,2024,65400,120,Government,low
+Ramaiah University of Applied Sciences,Mysore,Industrial Engineering,ST,2024,65700,120,Government,low
+Alliance University,Mysore,Computer Science,ST,2024,66000,180,Government,low
+Kristu Jayanti College,Mysore,Computer Science,Cat-1,2024,66300,180,Government,low
+Atria Institute of Technology,Mysore,Computer Science,Cat-1,2024,66600,180,Government,low
+Sri Sri Institute of Technology,Mysore,Information Science,Cat-1,2024,66900,180,Government,low
+Bangalore Technological Institute,Mangalore,Information Science,Cat-1,2024,67200,180,Private,low
+Govt College of Engineering Bangalore,Mangalore,Information Science,Cat-1,2024,67500,180,Private,medium
+Chanakya University,Mangalore,Electronics and Communication,Cat-1,2024,67800,120,Private,medium
+Christ University School of Engineering,Mangalore,Electronics and Communication,Cat-1,2024,68100,120,Private,medium
+Jain University,Mangalore,Electronics and Communication,2A,2024,68400,120,Private,medium
+Manipal Institute of Technology,Hubli,Electrical and Electronics,2A,2024,68700,120,Private,medium
+Sharnbasva University,Hubli,Electrical and Electronics,2A,2024,69000,120,Private,medium
+KS Institute of Technology,Hubli,Electrical and Electronics,2A,2024,69300,120,Private,medium
+Sapthagiri College of Engineering,Hubli,Mechanical Engineering,2A,2024,69600,120,Private,medium
+ACS College of Engineering,Hubli,Mechanical Engineering,2A,2024,69900,120,Private,medium
+RV College of Engineering,Manipal,Mechanical Engineering,2A,2024,70200,120,Private,medium
+BMS College of Engineering,Manipal,Civil Engineering,2B,2024,70500,120,Autonomous,medium
+PES University,Manipal,Civil Engineering,2B,2024,70800,120,Autonomous,medium
+MS Ramaiah Institute of Technology,Manipal,Civil Engineering,2B,2024,71100,120,Autonomous,medium
+Dayananda Sagar College of Engineering,Manipal,Biotechnology,2B,2024,71400,120,Autonomous,high
+BMS Institute of Technology,Tumkur,Biotechnology,2B,2024,71700,120,Autonomous,high
+NIE Institute of Technology,Tumkur,Biotechnology,2B,2024,72000,120,Autonomous,high
+SJCE Mysore,Tumkur,Industrial Engineering,2B,2024,72300,120,Autonomous,high
+The National Institute of Engineering,Tumkur,Industrial Engineering,3A,2024,72600,120,Autonomous,high
+Malnad College of Engineering,Tumkur,Industrial Engineering,3A,2024,72900,120,Autonomous,high
+NMAM Institute of Technology,Hassan,Computer Science,3A,2024,73200,180,Autonomous,high
+Sahyadri College of Engineering,Hassan,Computer Science,3A,2024,73500,180,Autonomous,high
+MIT Manipal,Hassan,Computer Science,3A,2024,73800,180,Government,high
+KLE Technological University,Hassan,Information Science,3A,2024,74100,180,Government,high
+BVB College of Engineering,Hassan,Information Science,3A,2024,74400,180,Government,high
+Siddaganga Institute of Technology,Bangalore,Information Science,3B,2024,74700,180,Government,high
+CMR Institute of Technology,Bangalore,Electronics and Communication,3B,2024,75000,120,Government,high
+Reva University,Bangalore,Electronics and Communication,3B,2024,75300,120,Government,premium
+Bangalore Institute of Technology,Bangalore,Electronics and Communication,3B,2024,75600,120,Government,premium
+Sir M Visvesvaraya Institute of Technology,Bangalore,Electrical and Electronics,3B,2024,75900,120,Government,premium
+JSS Science and Technology University,Mysore,Electrical and Electronics,3B,2024,76200,120,Government,premium
+Global Academy of Technology,Mysore,Electrical and Electronics,3B,2024,76500,120,Government,premium
+New Horizon College of Engineering,Mysore,Mechanical Engineering,General,2024,76800,120,Government,premium
+Acharya Institute of Technology,Mysore,Mechanical Engineering,General,2024,77100,120,Private,premium
+AMC Engineering College,Mysore,Mechanical Engineering,General,2024,77400,120,Private,premium
+Vidyavardhaka College of Engineering,Mangalore,Civil Engineering,General,2024,77700,120,Private,premium
+Nitte Meenakshi Institute of Technology,Mangalore,Civil Engineering,General,2024,78000,120,Private,premium
+East West Institute of Technology,Mangalore,Civil Engineering,General,2024,78300,120,Private,premium
+Oxford College of Engineering,Mangalore,Biotechnology,General,2024,78600,120,Private,premium
+Jyothy Institute of Technology,Mangalore,Biotechnology,OBC,2024,78900,120,Private,premium
+Presidency University,Hubli,Biotechnology,OBC,2024,79200,120,Private,low
+Ramaiah University of Applied Sciences,Hubli,Industrial Engineering,OBC,2024,79500,120,Private,low
+Alliance University,Hubli,Industrial Engineering,OBC,2024,79800,120,Private,low
+Kristu Jayanti College,Hubli,Industrial Engineering,OBC,2024,80100,120,Private,low
+Atria Institute of Technology,Hubli,Computer Science,OBC,2024,80400,180,Autonomous,low
+Sri Sri Institute of Technology,Manipal,Computer Science,OBC,2024,80700,180,Autonomous,low
+Bangalore Technological Institute,Manipal,Computer Science,SC,2024,81000,180,Autonomous,low
+Govt College of Engineering Bangalore,Manipal,Information Science,SC,2024,81300,180,Autonomous,low
+Chanakya University,Manipal,Information Science,SC,2024,81600,180,Autonomous,low
+Christ University School of Engineering,Manipal,Information Science,SC,2024,81900,180,Autonomous,low
+Jain University,Tumkur,Electronics and Communication,SC,2024,82200,120,Autonomous,low
+Manipal Institute of Technology,Tumkur,Electronics and Communication,SC,2024,82500,120,Autonomous,low
+Sharnbasva University,Tumkur,Electronics and Communication,SC,2024,82800,120,Autonomous,low
+KS Institute of Technology,Tumkur,Electrical and Electronics,ST,2024,83100,120,Autonomous,medium
+Sapthagiri College of Engineering,Tumkur,Electrical and Electronics,ST,2024,83400,120,Autonomous,medium
+ACS College of Engineering,Hassan,Electrical and Electronics,ST,2024,83700,120,Government,medium
+RV College of Engineering,Hassan,Mechanical Engineering,ST,2024,84000,120,Government,medium
+BMS College of Engineering,Hassan,Mechanical Engineering,ST,2024,84300,120,Government,medium
+PES University,Hassan,Mechanical Engineering,ST,2024,84600,120,Government,medium
+MS Ramaiah Institute of Technology,Hassan,Civil Engineering,ST,2024,84900,120,Government,medium
+Dayananda Sagar College of Engineering,Bangalore,Civil Engineering,Cat-1,2024,85200,120,Government,medium
+BMS Institute of Technology,Bangalore,Civil Engineering,Cat-1,2024,85500,120,Government,medium
+NIE Institute of Technology,Bangalore,Biotechnology,Cat-1,2024,85800,120,Government,medium
+SJCE Mysore,Bangalore,Biotechnology,Cat-1,2024,86100,120,Government,medium
+The National Institute of Engineering,Bangalore,Biotechnology,Cat-1,2024,86400,120,Government,medium
+Malnad College of Engineering,Mysore,Industrial Engineering,Cat-1,2024,86700,120,Government,medium
+NMAM Institute of Technology,Mysore,Industrial Engineering,Cat-1,2024,87000,120,Private,high
+Sahyadri College of Engineering,Mysore,Industrial Engineering,2A,2024,87300,120,Private,high
+MIT Manipal,Mysore,Computer Science,2A,2024,87600,180,Private,high
+KLE Technological University,Mysore,Computer Science,2A,2024,87900,180,Private,high
+BVB College of Engineering,Mangalore,Computer Science,2A,2024,88200,180,Private,high
+Siddaganga Institute of Technology,Mangalore,Information Science,2A,2024,88500,180,Private,high
+CMR Institute of Technology,Mangalore,Information Science,2A,2024,88800,180,Private,high
+Reva University,Mangalore,Information Science,2A,2024,89100,180,Private,high
+Bangalore Institute of Technology,Mangalore,Electronics and Communication,2B,2024,89400,120,Private,high
+Sir M Visvesvaraya Institute of Technology,Hubli,Electronics and Communication,2B,2024,89700,120,Private,high
+JSS Science and Technology University,Hubli,Electronics and Communication,2B,2024,90000,120,Private,high
+Global Academy of Technology,Hubli,Electrical and Electronics,2B,2024,90300,120,Autonomous,high
+New Horizon College of Engineering,Hubli,Electrical and Electronics,2B,2024,90600,120,Autonomous,high
+Acharya Institute of Technology,Hubli,Electrical and Electronics,2B,2024,90900,120,Autonomous,premium
+AMC Engineering College,Manipal,Mechanical Engineering,2B,2024,91200,120,Autonomous,premium
+Vidyavardhaka College of Engineering,Manipal,Mechanical Engineering,3A,2024,91500,120,Autonomous,premium
+Nitte Meenakshi Institute of Technology,Manipal,Mechanical Engineering,3A,2024,91800,120,Autonomous,premium
+East West Institute of Technology,Manipal,Civil Engineering,3A,2024,92100,120,Autonomous,premium
+Oxford College of Engineering,Manipal,Civil Engineering,3A,2024,92400,120,Autonomous,premium
+Jyothy Institute of Technology,Tumkur,Civil Engineering,3A,2024,92700,120,Autonomous,premium
+Presidency University,Tumkur,Biotechnology,3A,2024,93000,120,Autonomous,premium
+Ramaiah University of Applied Sciences,Tumkur,Biotechnology,3A,2024,93300,120,Autonomous,premium
+Alliance University,Tumkur,Biotechnology,3B,2024,93600,120,Government,premium
+Kristu Jayanti College,Tumkur,Industrial Engineering,3B,2024,93900,120,Government,premium
+Atria Institute of Technology,Hassan,Industrial Engineering,3B,2024,94200,120,Government,premium
+Sri Sri Institute of Technology,Hassan,Industrial Engineering,3B,2024,94500,120,Government,premium
+Bangalore Technological Institute,Hassan,Computer Science,3B,2024,94800,180,Government,low
+Govt College of Engineering Bangalore,Hassan,Computer Science,3B,2024,95100,180,Government,low
+Chanakya University,Hassan,Computer Science,3B,2024,95400,180,Government,low
+Christ University School of Engineering,Bangalore,Information Science,General,2024,95700,180,Government,low
+Jain University,Bangalore,Information Science,General,2024,96000,180,Government,low
+Manipal Institute of Technology,Bangalore,Information Science,General,2024,96300,180,Government,low
+Sharnbasva University,Bangalore,Electronics and Communication,General,2024,96600,120,Government,low
+KS Institute of Technology,Bangalore,Electronics and Communication,General,2024,96900,120,Private,low
+Sapthagiri College of Engineering,Mysore,Electronics and Communication,General,2024,97200,120,Private,low
+ACS College of Engineering,Mysore,Electrical and Electronics,General,2024,97500,120,Private,low
+RV College of Engineering,Mysore,Electrical and Electronics,OBC,2024,97800,120,Private,low
+BMS College of Engineering,Mysore,Electrical and Electronics,OBC,2024,98100,120,Private,low
+PES University,Mysore,Mechanical Engineering,OBC,2024,98400,120,Private,low
+MS Ramaiah Institute of Technology,Mangalore,Mechanical Engineering,OBC,2024,98700,120,Private,medium
+Dayananda Sagar College of Engineering,Mangalore,Mechanical Engineering,OBC,2024,99000,120,Private,medium
+BMS Institute of Technology,Mangalore,Civil Engineering,OBC,2024,99300,120,Private,medium
+NIE Institute of Technology,Mangalore,Civil Engineering,OBC,2024,99600,120,Private,medium
+SJCE Mysore,Mangalore,Civil Engineering,SC,2024,99900,120,Private,medium
